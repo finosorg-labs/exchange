@@ -121,7 +121,7 @@ go:
 	@CGO_CFLAGS_ALLOW="-m(avx2|avx512f|avx512dq|fma|sse4\.2)" go build -tags lib ./...
 	@echo "==> Go build successful (lib mode)"
 
-test: linux
+test:
 	@echo "==> Rebuilding with coverage enabled"
 	@$(CMAKE) $(COVERAGE_CONFIG)
 	@$(CMAKE) --build $(LINUX_BUILD_DIR) --parallel
